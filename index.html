@@ -62,7 +62,7 @@ header.nav{position:sticky;top:0;z-index:20;background:rgba(245,241,234,.88);bac
 .cta-row{display:flex;gap:12px;flex-wrap:wrap}
 .proof{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(40px,6vw,72px);border-top:1px solid var(--ink)}
 .proof div{padding:20px 20px 0 0}
-.proof b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(40px,6vw,76px);letter-spacing:-.04em;line-height:1}
+.proof b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(40px,5vw,66px);letter-spacing:-.04em;line-height:1;white-space:nowrap}
 .proof span{display:block;font-size:14px;color:var(--muted);margin-top:8px;max-width:26ch}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .hero .meta,.hero h1,.hero .sub,.proof{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
@@ -88,6 +88,9 @@ header.nav{position:sticky;top:0;z-index:20;background:rgba(245,241,234,.88);bac
 .c3{background:var(--mint);border-color:var(--mint)}
 .c5,.c6{grid-column:span 3}
 .c6{background:var(--peach);border-color:var(--peach)}
+.c7{grid-column:span 6;background:var(--lav);border-color:var(--lav);flex-direction:row;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.c7 .txt{max-width:60ch;display:flex;flex-direction:column;gap:14px}
+.card.c7 .metric{margin-top:0;padding-top:0}
 .c1 h3{font-size:clamp(34px,4.6vw,60px)}
 .dims{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:auto;padding-top:18px}
 .dims div{background:rgba(255,255,255,.55);border-radius:14px;padding:12px 14px;font-size:14px;line-height:1.35}
@@ -205,7 +208,8 @@ dialog[open]{display:grid;grid-template-rows:auto 1fr;animation:rise .35s cubic-
 @media (max-width:860px){
   .nav ul{display:none}
   .work,.lab,.about,.kit,.steps,.facts{grid-template-columns:1fr}
-  .c1,.c2,.c3,.c4,.c5,.c6{grid-column:auto}
+  .c1,.c2,.c3,.c4,.c5,.c6,.c7{grid-column:auto}
+  .c7{flex-direction:column;align-items:flex-start}
   .steps .step{border-bottom:1px solid var(--line);padding-bottom:22px}
   .proof{grid-template-columns:1fr}
   .proof div{border-bottom:1px solid var(--line);padding-bottom:18px}
@@ -256,15 +260,15 @@ dialog[open]{display:grid;grid-template-rows:auto 1fr;animation:rise .35s cubic-
   </div>
   <div class="proof">
     <div><b>2w → 3d</b><span>Front-end development time, through rapid prototyping</span></div>
-    <div><b>35%</b><span>Better expert discovery within 2 weeks</span></div>
-    <div><b>+12%</b><span>DAU from a multilingual AI news feature</span></div>
+    <div><b>35%</b><span>Increase in expert profile views</span></div>
+    <div><b>4% → 12%</b><span>Daily active rate in 1 month, from a multilingual AI news feature</span></div>
   </div>
 </div>
 
 <section id="work"><div class="wrap">
   <div class="sh">
     <div><p class="kicker">Selected work</p><h2>Ideas into <em>impact.</em></h2></div>
-    <span class="mono">Shipped at BossWorks</span>
+    <span class="mono">Shipped at BossWorks and BossWallah</span>
   </div>
   <div class="work">
     <article class="card c1">
@@ -288,14 +292,14 @@ dialog[open]{display:grid;grid-template-rows:auto 1fr;animation:rise .35s cubic-
     <article class="card c3">
       <p class="kicker">BossWorks · 03</p>
       <h3>News that speaks every language.</h3>
-      <p>Built a multilingual AI news summarization feature as an AI/ML engineer, then productized it: wrote the PRD, defined success metrics, and handed it to the team.</p>
-      <div class="metric"><b>+12%</b><span>Daily active users</span></div>
+      <p>Owned a multilingual AI news summarization feature end to end: wrote the PRD and success metrics, and built the summarization pipeline hands-on.</p>
+      <div class="metric"><b>4% → 12%</b><span>Daily active rate in 1 month</span></div>
     </article>
     <article class="card c4">
       <p class="kicker">BossWorks · 04</p>
       <h3>Expert discovery, reimagined.</h3>
       <p>Funnel analysis showed multilingual users searching in 2 to 3 words and finding no relevant experts. I shipped real-time semantic suggestions, multilingual matching, and filters.</p>
-      <div class="metric"><b>35%</b><span>Better discovery in 2 weeks</span></div>
+      <div class="metric"><b>35%</b><span>More expert profile views</span></div>
     </article>
     <article class="card c5">
       <p class="kicker">BossWorks · 05</p>
@@ -306,8 +310,16 @@ dialog[open]{display:grid;grid-template-rows:auto 1fr;animation:rise .35s cubic-
     <article class="card c6">
       <p class="kicker">BossWorks · 06</p>
       <h3>Building with speed, not shortcuts.</h3>
-      <p>Built working prototypes in Cursor that followed the front-end code rules, iterated on them live with the PM, and handed developers code they used directly.</p>
+      <p>Prototyped features in Cursor against the team's front-end code standards; developers shipped the working code directly.</p>
       <div class="metric"><b>2w → 3d</b><span>Front-end development time</span></div>
+    </article>
+    <article class="card c7">
+      <div class="txt">
+        <p class="kicker">BossWallah · 07</p>
+        <h3>Courses in six languages.</h3>
+        <p>Built an AI transcription pipeline on Google Cloud Platform for course content, enabling multilingual learning across 6 languages.</p>
+      </div>
+      <div class="metric"><b>100+</b><span>Hours processed at 85% accuracy</span></div>
     </article>
   </div>
 </div></section>
@@ -323,7 +335,7 @@ dialog[open]{display:grid;grid-template-rows:auto 1fr;animation:rise .35s cubic-
 <section id="experience"><div class="wrap">
   <div class="sh">
     <div><p class="kicker">Experience</p><h2>Where I've <em>worked.</em></h2></div>
-    <span class="mono">3 roles · 2023 to now</span>
+    <span class="mono">4 roles · 2023 to now</span>
   </div>
   <div class="exp">
     <details class="role" open>
@@ -335,31 +347,46 @@ dialog[open]{display:grid;grid-template-rows:auto 1fr;animation:rise .35s cubic-
       <div class="more-body">
         <p class="now">Live with 2 large enterprise customers: financial settlement and accounting for the food supply chain.</p>
         <ul class="b">
-          <li>Own product for a financial settlement and accounting platform, replacing complex, calculation-heavy Excel workflows with one system for revenue, costs, deductions, and supplier payouts. Lead a team of 1 designer and 2 engineers.</li>
-          <li>Shipped a supplier portal and dashboards giving suppliers and finance teams self-serve visibility into inventory, allocations, and projected earnings.</li>
-          <li>Defined requirements for AI recommendation agents that schedule charges and generate reports: responsibilities, tool-calling workflows, data sources, guardrails, edge cases, and escalation paths.</li>
-          <li>Ran user testing with customer finance teams and tracked defects with engineering, catching settlement edge cases before go-live.</li>
+          <li>Own a B2B financial settlement and accounting platform, replacing manual, calculation-heavy Excel workflows for revenue, costs, deductions, and supplier payouts. Lead delivery with 1 designer and 2 engineers.</li>
+          <li>Automated manual finance work (applying charges, tracking settlements that stay open for months to years, allocating inventory) with dashboards for sales-cycle review and settlement status.</li>
+          <li>Defined requirements for AI agents that let finance users write complex charge conditions in plain language, suggest inventory allocations, schedule charges, and generate reports: tool-calling workflows, data sources, guardrails, edge cases, and escalation paths.</li>
+          <li>Shipped a self-serve supplier portal and dashboards showing inventory, allocations, and projected earnings.</li>
+          <li>Ran UAT with customer finance teams and triaged defects with engineering, catching settlement edge cases before go-live.</li>
         </ul>
-        <ul class="tags"><li>B2B SaaS</li><li>Fintech workflows</li><li>Agentic AI</li><li>User testing</li></ul>
+        <ul class="tags"><li>B2B SaaS</li><li>Fintech workflows</li><li>Agentic AI</li><li>UAT</li></ul>
       </div>
     </details>
     <details class="role">
       <summary>
-        <div><p class="kicker">Product and AI</p><h3>BossWorks</h3><p class="title">AI/ML Engineer → Associate Product Manager</p></div>
+        <div><p class="kicker">Product and AI</p><h3>BossWorks</h3><p class="title">Associate Product Manager, AI · Subsidiary of BossWallah</p></div>
         <span class="plus" aria-hidden="true"></span>
-        <p class="out">Shipped an AI launch platform, a multilingual news feature (+12% DAU), and an agent evaluation framework.</p>
-        <p class="when"><span>Feb 2024 to Mar 2026</span><span>Bangalore, India</span></p>
+        <p class="out">Tripled daily active rate (4% to 12%), owned an AI business launch platform, and built an agent evaluation framework.</p>
+        <p class="when"><span>May 2024 to Mar 2026</span><span>Bangalore, India</span></p>
       </summary>
       <div class="more-body">
         <ul class="b">
-          <li>Owned end-to-end development of an AI-powered business launch platform, turning entrepreneur needs into workflows for AI-generated business plans, financial planning, budgeting, and execution.</li>
-          <li>Led product definition for AI business assistants: functional requirements, conversation flows, prompt strategy, and expected model behavior, with AI/ML engineers.</li>
-          <li>Cut front-end development time from 2 weeks to 3 days: prototyped in Cursor following the front-end code rules, iterated live with the PM, and handed developers working code they used directly.</li>
-          <li>Improved expert discovery by 35% within 2 weeks: ran funnel analysis, found multilingual users searching in 2 to 3 words with no relevant results, then shipped real-time semantic suggestions, multilingual matching, and filters.</li>
-          <li>Built (as AI/ML engineer) and then productized a multilingual AI news summarization feature: wrote the PRD, defined success metrics, and handed it to the team, contributing to a 12% increase in DAU.</li>
-          <li>Developed an evaluation framework for AI agents covering factual accuracy, context utilization, hallucination and grounding, safety compliance, and response quality.</li>
+          <li>Tripled daily active rate from 4% to 12% within 1 month by owning a multilingual AI news summarization feature end to end: wrote the PRD and success metrics, and built the summarization pipeline hands-on.</li>
+          <li>Increased expert profile views by 35%: ran funnel analysis to find drop-offs, found multilingual users searching in 2 to 3 words with no relevant results, then shipped real-time semantic search suggestions, multilingual matching, and filters.</li>
+          <li>Owned an AI-powered business launch platform for first-time founders (AI business plans, financial planning, budgeting): defined requirements, conversation flows, prompt strategy, and expected model behavior for its AI assistants with AI/ML engineers.</li>
+          <li>Cut front-end development time from 2 weeks to 3 days by prototyping features in Cursor against the team's front-end code standards; developers shipped the working code directly.</li>
+          <li>Built an evaluation framework for AI agents scoring factual accuracy, context utilization, hallucination and grounding, safety compliance, and response quality.</li>
         </ul>
         <ul class="tags"><li>AI agents</li><li>Evals</li><li>Rapid prototyping</li><li>Growth</li></ul>
+      </div>
+    </details>
+    <details class="role">
+      <summary>
+        <div><p class="kicker">AI engineering</p><h3>BossWallah</h3><p class="title">AI/ML Intern · Formerly ffreedom</p></div>
+        <span class="plus" aria-hidden="true"></span>
+        <p class="out">Processed 100+ hours of course content at 85% accuracy, across 6 languages.</p>
+        <p class="when"><span>Feb 2024 to Apr 2024</span><span>Bangalore, India</span></p>
+      </summary>
+      <div class="more-body">
+        <ul class="b">
+          <li>Built an AI transcription pipeline on Google Cloud Platform that processed 100+ hours of course content at 85% accuracy, enabling multilingual learning across 6 languages.</li>
+          <li>Built an in-app semantic search engine to improve content discovery and navigation across the platform.</li>
+        </ul>
+        <ul class="tags"><li>Transcription</li><li>Semantic search</li><li>Google Cloud</li></ul>
       </div>
     </details>
     <details class="role">
@@ -397,8 +424,8 @@ dialog[open]{display:grid;grid-template-rows:auto 1fr;animation:rise .35s cubic-
     <div><p class="kicker">My toolkit</p><h2>What I bring to <em>the table.</em></h2></div>
   </div>
   <div class="kit">
-    <div><h3>Product management</h3><p>Product thinking · Roadmaps · Backlogs · Prioritization · Sprint execution · Cross-functional delivery · PRDs · Funnel analysis · User research · Stakeholder management</p></div>
-    <div><h3>AI and intelligent systems</h3><p>AI agents · Prompt engineering · RAG · AI workflows · AI product design · Workflow automation</p></div>
+    <div><h3>Product management</h3><p>Product strategy · Product thinking · Roadmaps · Backlogs · Prioritization · Success metrics and KPIs · Sprint execution · Product launch · UAT · Cross-functional leadership · PRDs · Funnel analysis · User research · Stakeholder management</p></div>
+    <div><h3>AI and intelligent systems</h3><p>LLMs · Generative AI · AI agents · Tool calling · Guardrails · Prompt engineering · RAG · AI workflows · AI product design · Workflow automation</p></div>
     <div><h3>Data and analytics</h3><p>Python · SQL · Data analysis · Product metrics</p></div>
     <div><h3>Tools and prototyping</h3><p>Claude · Cursor · Lovable · Bolt · Jira · Figma · Notion</p></div>
   </div>
@@ -618,40 +645,47 @@ It flags a version only with 30 or more reviews on each side, a proper statistic
 
 <template id="doc-resume">
   <h2>Namrata Singh</h2>
-  <p class="mono" style="color:var(--muted)">AI Product Manager · Bangalore, India</p>
+  <p class="mono" style="color:var(--muted)">Product Manager | AI Product Manager · Bangalore, India</p>
   <p>namratasingh0712@gmail.com · linkedin.com/in/namrata-singh798</p>
   <h3 id="r-summary">Summary</h3>
-  <p>AI Product Manager with ~3 years across AI/ML engineering and product, building B2B and B2C AI products. Shipped a financial settlement platform live with 2 large enterprise customers, and AI features that drove a 12% DAU increase and 35% better expert discovery.</p>
+  <p>Product Manager with 3 years of experience in AI products, backed by hands-on AI/ML engineering. Builds B2B fintech and B2C AI products end to end, from discovery and PRDs to LLM agent design, evaluation, and launch. Shipped a financial settlement platform live with 2 large enterprise customers, and AI features that tripled daily active rate (4% to 12%) and raised expert profile views by 35%.</p>
   <h3 id="r-exp">Experience</h3>
   <p><strong style="color:var(--ink)">Product Manager, Terrantic</strong><br>Apr 2026 to present · Bangalore, India</p>
   <ul>
-    <li>Own product for a financial settlement and accounting platform, live with 2 large enterprise customers, replacing complex, calculation-heavy Excel workflows with one system for revenue, costs, deductions, and supplier payouts. Lead a team of 1 designer and 2 engineers.</li>
-    <li>Shipped a supplier portal and dashboards giving suppliers and finance teams self-serve visibility into inventory, allocations, and projected earnings.</li>
-    <li>Defined requirements for AI recommendation agents that schedule charges and generate reports: responsibilities, tool-calling workflows, data sources, guardrails, edge cases, and escalation paths.</li>
-    <li>Ran user testing with customer finance teams and tracked defects with engineering, catching settlement edge cases before go-live.</li>
+    <li>Own a B2B financial settlement and accounting platform, live with 2 large enterprise customers, replacing manual, calculation-heavy Excel workflows for revenue, costs, deductions, and supplier payouts. Lead delivery with 1 designer, 2 engineers.</li>
+    <li>Automated manual finance work (applying charges, tracking settlements that stay open for months to years, allocating inventory) with dashboards for sales-cycle review and settlement status.</li>
+    <li>Defined requirements for AI agents that let finance users write complex charge conditions in plain language, suggest inventory allocations, schedule charges, and generate reports: tool-calling workflows, data sources, guardrails, edge cases, and escalation paths.</li>
+    <li>Shipped a self-serve supplier portal and dashboards showing inventory, allocations, and projected earnings.</li>
+    <li>Ran UAT with customer finance teams and triaged defects with engineering, catching settlement edge cases before go-live.</li>
   </ul>
-  <p><strong style="color:var(--ink)">AI/ML Engineer → Associate Product Manager, BossWorks</strong><br>Feb 2024 to Mar 2026 · Bangalore, India</p>
+  <p><strong style="color:var(--ink)">Associate Product Manager – AI, BossWorks (subsidiary of BossWallah)</strong><br>May 2024 to Mar 2026 · Bangalore, India</p>
   <ul>
-    <li>Built (as AI/ML engineer) and then productized a multilingual AI news summarization feature: wrote the PRD, defined success metrics, and handed it to the team, contributing to a 12% increase in DAU.</li>
-    <li>Improved expert discovery by 35% within 2 weeks: ran funnel analysis to locate drop-offs, found multilingual users searching in 2–3 words with no relevant results, then shipped real-time semantic search suggestions, multilingual matching, and filters.</li>
-    <li>Cut front-end development time from 2 weeks to 3 days: prototyped in Cursor following the front-end code rules, iterated live with the PM, and handed developers working code they used directly.</li>
+    <li>Tripled daily active rate from 4% to 12% within 1 month by owning a multilingual AI news summarization feature end to end: wrote the PRD and success metrics, and built the summarization pipeline hands-on.</li>
+    <li>Increased expert profile views by 35%: ran funnel analysis to find drop-offs, found multilingual users searching in 2–3 words with no relevant results, then shipped real-time semantic search suggestions, multilingual matching, and filters.</li>
+    <li>Owned an AI-powered business launch platform for first-time founders (AI business plans, financial planning, budgeting): defined requirements, conversation flows, prompt strategy, and expected model behavior for its AI assistants with AI/ML engineers.</li>
+    <li>Cut front-end development time from 2 weeks to 3 days by prototyping features in Cursor against the team's front-end code standards; developers shipped the working code directly.</li>
     <li>Built an evaluation framework for AI agents scoring factual accuracy, context utilization, hallucination and grounding, safety compliance, and response quality.</li>
-    <li>Owned an AI-powered business launch platform for first-time founders (AI business plans, financial planning, budgeting), defining requirements, conversation flows, prompt strategy, and expected model behavior for its AI assistants with AI/ML engineers.</li>
+  </ul>
+  <p><strong style="color:var(--ink)">AI/ML Intern, BossWallah (formerly ffreedom)</strong><br>Feb 2024 to Apr 2024 · Bangalore, India</p>
+  <ul>
+    <li>Built an AI transcription pipeline on Google Cloud Platform that processed 100+ hours of course content at 85% accuracy, enabling multilingual learning across 6 languages.</li>
+    <li>Built an in-app semantic search engine to improve content discovery and navigation across the platform.</li>
   </ul>
   <p><strong style="color:var(--ink)">Data Analyst Intern, Reliance Industries Limited</strong><br>Jun 2023 to Aug 2023 · Shahdol, India</p>
   <ul><li>Built forecasting models that improved prediction accuracy by 20% and dashboards that cut reporting turnaround by 40%.</li></ul>
   <h3 id="r-projects">Projects</h3>
-  <p><strong style="color:var(--ink)">Voice of Customer Copilot</strong><br>AI copilot: app-store reviews to a ranked fix list · Python, Streamlit<br><a href="https://voice-of-customer-copilot-f6achlhlvutr6xyye3sdms.streamlit.app/" target="_blank" rel="noopener" style="color:var(--ink)">Live demo ↗</a> · <a href="#case-study" data-doc="case-study" style="color:var(--ink)">Case study</a></p>
+  <p><strong style="color:var(--ink)">Voice of Customer Copilot</strong><br>AI copilot: app-store reviews to a ranked fix list · Python, Streamlit, LLMs<br><a href="https://voice-of-customer-copilot-f6achlhlvutr6xyye3sdms.streamlit.app/" target="_blank" rel="noopener" style="color:var(--ink)">Live demo ↗</a> · <a href="#case-study" data-doc="case-study" style="color:var(--ink)">Case study</a></p>
   <ul>
-    <li>Built a copilot that turns 4,600 app reviews into 10 ranked problems to fix; AI reads, code counts and ranks.</li>
+    <li>Turned 4,600 app reviews into the top 10 problems to fix, ranked by frequency and impact: the LLM classifies each review, and code counts and ranks the issues.</li>
   </ul>
   <p><strong style="color:var(--ink)">Text-to-SQL Query Conversion</strong><br>LLM pipeline for natural-language data access · Python, SQL, Streamlit</p>
-  <ul><li>Built an LLM pipeline that converts natural-language questions into SQL, with a Streamlit interface.</li></ul>
+  <ul><li>Built an LLM pipeline that converts natural-language questions into SQL, so non-technical users can query data without SQL.</li></ul>
   <h3 id="r-skills">Skills</h3>
   <table>
-    <tr><th>Product</th><td>Product Discovery, PRDs, Roadmapping, Prioritization, Backlog Management, Funnel Analysis, User Research, User Testing, Stakeholder Management, Agile, Rapid Prototyping, Product Metrics</td></tr>
-    <tr><th>AI</th><td>AI Agents, Agentic Workflows, LLM Evaluation, Prompt Engineering, RAG, Semantic Search, AI Product Design, Workflow Automation</td></tr>
-    <tr><th>Data and tools</th><td>Python, SQL, Data Analysis, Claude, Cursor, Lovable, Bolt, JIRA, Figma, Notion</td></tr>
+    <tr><th>Product</th><td>Product Strategy, Product Discovery, PRDs, Roadmapping, Prioritization, Backlog Management, Success Metrics and KPIs, Funnel Analysis, User Research, User Acceptance Testing, Product Launch, Stakeholder Management, Cross-functional Leadership, Agile, Rapid Prototyping</td></tr>
+    <tr><th>AI</th><td>LLMs, Generative AI, AI Agents, Agentic Workflows, Tool Calling, LLM Evaluation, Guardrails, Prompt Engineering, RAG, Semantic Search, AI Product Design</td></tr>
+    <tr><th>Domain</th><td>B2B SaaS, Fintech, Financial Settlement and Accounting, Consumer Apps</td></tr>
+    <tr><th>Tools</th><td>Python, SQL, JIRA, Figma, Notion, Cursor, Claude, Lovable, Bolt</td></tr>
   </table>
   <h3 id="r-edu">Education and achievements</h3>
   <ul>
@@ -682,7 +716,7 @@ const PROJECTS = [
   {
     id: 'text-to-sql', kind: 'sql',
     kicker: 'LLM project', title: 'Text-to-SQL Query Conversion',
-    summary: 'Built an LLM-powered pipeline that converts natural-language questions into SQL for data access.',
+    summary: 'Built an LLM-powered pipeline that converts natural-language questions into SQL, so non-technical users can query data without SQL.',
     tags: ['SQL', 'Streamlit', 'Natural language processing'], docs: []
   }
 ];
